@@ -13,7 +13,7 @@ Edit a short configuration block, drop in your own activation algorithm, and you
 - **Result screen.** Shows the ID and the generated code, plus a "Copy code" helper (see [Copying the code](#copying-the-code)).
 - **No special APIs.** Standard MIDP 2.0 only.
 
-##Why?
+## Why?
 
 In short: **Simplicity and high accessibility**. J2ME midlets runs on almost any device; furthermore, you don’t need a full-blown development environment to build this MIDlet—you can easily build it right on your Android phone, or even on your J2ME-enabled retro mobile.
 
